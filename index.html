@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f8f7f2">
+<title>Собеседование на газовоз · Вопросы и тренировка</title>
+<style>
+:root{color-scheme:light;--paper:#f8f7f2;--ink:#142e42;--muted:#516573;--sea:#00685e;--foam:#e5f3ed;--rule:#d5dfdb;--white:#fffefa;--gold:#eab778;--max:740px;--pad:clamp(14px,4.6vw,32px)}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:100%/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:108px}
+body,h1,h2,h3,p,ul{margin:0}
+body{min-width:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);overflow-wrap:anywhere}
+button,a{color:inherit;font:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{background:none;border:none;cursor:pointer;padding:0;text-align:inherit}
+:focus-visible{outline:3px solid #23808f;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+button:active,a:active{opacity:.78}
+[hidden]{display:none!important}
+.wrap{max-width:var(--max);margin:auto;padding-inline:var(--pad)}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:clamp(14px,3.7vh,32px) 14px}
+.identity{display:flex;align-items:center;gap:clamp(9px,2.7vw,18px)}
+.ship{width:clamp(65px,20vw,110px);flex:none;height:auto}
+h1{font-size:clamp(17px,4.7vw,24px);line-height:1.14;letter-spacing:-.035em;font-weight:740}
+h1 span{display:block}
+.pdf{min-height:44px;display:flex;gap:5px;align-items:center;text-decoration:none;font-size:14px;font-weight:670;color:var(--sea);padding:0 3px}
+nav{display:grid;grid-template-columns:1fr 1.42fr .92fr;gap:4px;border:1px solid #d9e0da;padding:3px;border-radius:14px;background:#eeefe9}
+nav button{text-align:center;border-radius:10px;font-size:clamp(14px,3.7vw,16px);font-weight:600;min-height:44px;color:var(--muted);letter-spacing:-.01em}
+nav button[aria-pressed=true]{background:var(--ink);color:white;box-shadow:0 1px 3px #142e4219}
+main{padding-block:clamp(20px,3.4vh,34px) calc(116px + env(safe-area-inset-bottom))}
+.eyebrow{font-size:.75rem;letter-spacing:.082em;font-weight:730;line-height:1.4;color:var(--sea);text-transform:uppercase}
+.progress{display:flex;align-items:center;gap:15px;justify-content:space-between;margin-bottom:10px}
+.counter{font-size:.875rem;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.counter b{color:var(--ink)}
+.track{display:flex;gap:4px;height:4px;margin-bottom:clamp(17px,3.1vh,26px)}
+.track i{background:#d8dfda;flex:1;border-radius:8px}
+.track .past{background:#79b4a7}
+.track .here{background:var(--sea)}
+.track .again{background:#d59c57}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:650;line-height:1.13;letter-spacing:-.028em;font-size:clamp(26px,5.6vw,38px);text-wrap:pretty}
+.question{color:var(--muted);font-size:clamp(16px,3.8vw,18px);margin-top:10px;line-height:1.42}
+.prompt{font-size:1.1rem;margin:17px 0 0}
+.answer{margin:20px 0 16px;border:1px solid #d4e4dc;background:var(--white);border-radius:17px;overflow:hidden}
+.answer section{padding:clamp(15px,4.1vw,23px)}
+.answer p{margin-top:7px;font-size:clamp(17px,4.25vw,19px);line-height:1.48}
+.answer .english{background:var(--foam)}
+.english p{color:#123f3c}
+details{border-bottom:1px solid var(--rule)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;list-style:none;min-height:54px;line-height:1.36;padding:12px 1px;font-weight:650}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--sea);font-size:23px;font-weight:400;line-height:1;flex:none}
+details[open]>summary::after{content:"−"}
+.long{padding-bottom:18px;line-height:1.6;white-space:pre-line}
+.sources{list-style:none;padding:0 0 12px}
+.sources a{color:var(--sea);text-underline-offset:3px;display:flex;min-height:44px;align-items:center;padding-block:7px}
+.helper{color:var(--muted);font-size:.95rem;margin-top:13px}
+.practice-note{margin-top:22px;border-top:1px solid var(--rule);padding-top:16px;color:var(--muted)}
+.actions{position:fixed;bottom:0;left:env(safe-area-inset-left);right:env(safe-area-inset-right);z-index:2;background:var(--paper);border-top:1px solid var(--rule);padding-block:11px calc(11px + env(safe-area-inset-bottom))}
+.actions .wrap,.pair{display:flex;align-items:stretch;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:50px;border-radius:13px;line-height:1.25;font-size:1rem;font-weight:650;letter-spacing:-.014em;background:var(--sea);color:#fff;padding:12px;flex:1}
+.secondary{background:var(--white);color:var(--ink);border:1px solid #c6d1cd}
+#prev{flex:.65}
+#resume{width:100%;margin-top:18px}
+.group{margin-top:27px}
+.group h3{padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.topic{display:flex;gap:12px;text-align:left;align-items:baseline;width:100%;padding:15px 0;border-bottom:1px solid var(--rule);line-height:1.35;font-size:1.05rem;font-weight:590}
+.topic .num{color:var(--sea);font-size:.875rem;font-weight:650;font-variant-numeric:tabular-nums;flex:none}
+.topic[aria-current=true] span:last-child{color:var(--sea);text-decoration:underline;text-underline-offset:4px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0}
+.score div{background:var(--foam);padding:18px;border-radius:15px}
+.score div+div{background:#f2eade}
+.score b{font:700 2.5rem/1.1 Georgia,serif;display:block;margin-bottom:5px}
+#result h3{margin-top:26px}
+#list{padding-bottom:48px}
+@media (min-width:720px){.mast{padding-top:34px;padding-bottom:22px}.actions{background:transparent;border:0;padding-bottom:22px;pointer-events:none}.actions .wrap{background:var(--paper);border:1px solid var(--rule);border-radius:20px;max-width:calc(var(--max) - 40px);padding:11px;box-shadow:0 6px 24px #102c3e0e;pointer-events:auto}h1 span{display:inline}.ship{width:94px}}
+@media (max-height:620px){.mast{padding-block:8px}.actions{padding-top:7px;padding-bottom:calc(7px + env(safe-area-inset-bottom))}.track{margin-bottom:14px}main{padding-top:16px}}
+@media (hover:hover){.btn:hover{background:#00564d}.secondary:hover,nav button[aria-pressed=false]:hover{background:var(--foam)}.topic:hover,summary:hover,.pdf:hover{color:#00574f;text-decoration:underline;text-underline-offset:3px}}
+.note{font-size:.88rem;color:#45636b;margin:20px 0}h2{font-size:clamp(23px,5.4vw,32px)}.progress .eyebrow{letter-spacing:.04em}</style>
+</head>
+<body>
+<header class="wrap">
+<div class="mast">
+<div class="identity">
+<svg class="ship" viewBox="0 0 126 72" fill="none" aria-hidden="true">
+<circle cx="96" cy="23" r="17" fill="#efbc80"/>
+<path d="M14 39V18h14v21M11 18h19v5H11z" fill="#163648"/>
+<path d="M19 17V7m-4 5h8m9 27V27h5v12" stroke="#163648" stroke-width="2"/>
+<path d="M14 21h4m2 0h5" stroke="#fffefa" stroke-width="1.6"/>
+<g fill="#b7dbce" stroke="#126a65" stroke-width="1.7">
+<path d="M40 39a10 13 0 0120 0zM63 39a10 13 0 0120 0zM86 39a10 13 0 0120 0z"/>
+</g>
+<path d="M50 27v-3m23 3v-3m23 3v-3" stroke="#126a65" stroke-width="3"/>
+<path d="M4 38h105l4-5h10l-12 18-8 4H16z" fill="#142e42"/>
+<path d="M11 48h102l-4 4H14z" fill="#218276"/>
+<path d="M6 56q7 4 14 0t14 0 14 0 14 0 14 0 14 0 14 0 14 0M31 64q7 4 14 0t14 0 14 0 14 0 14 0" stroke="#00685e" stroke-width="2.3" stroke-linecap="round"/>
+</svg>
+<h1>Собеседование <span>на газовоз</span></h1>
+</div>
+<a class="pdf" id="pdf" href="./guide.pdf" download="guide.pdf" aria-label="Скачать PDF для чтения без интернета">
+<svg width="17" height="18" viewBox="0 0 18 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 1v10m-4-4 4 4 4-4M2 12v4h14v-4"/></svg>PDF</a>
+</div>
+<nav aria-label="Разделы">
+<button id="read" aria-pressed="true">Читать</button>
+<button id="practice" aria-pressed="false">Тренировка</button>
+<button id="topics" aria-pressed="false">Темы</button>
+</nav>
+</header>
+<main class="wrap" id="main" tabindex="-1"></main>
+<footer class="actions" id="actions"><div class="wrap" id="buttons"></div></footer>
+<script>
+'use strict';
+const cards=[{"n": 2, "title": "Кто кому уступает?", "group": "Как разойтись в море", "prompt": "Судно справа пересекает твой курс. Есть риск столкновения. Кто уступает?", "q": "You see a power-driven vessel crossing from starboard. There is a risk of collision. What do you do?", "short": "Если оба судна с механическим двигателем видят друг друга и нет особых условий, уступаю я. Действую заранее и явно. По возможности не пересекаю его курс по носу.", "items": [["Как понять, что есть риск?", "Веди наблюдение глазами, на слух и по радару. Если пеленг почти не меняется, а расстояние уменьшается, есть риск. При сомнении считай, что он есть. Держи безопасную скорость."], ["Если другое судно справа", "При пересечении курсов двух обычных судов с механическим двигателем на виду друг у друга и риске столкновения уступаешь ты. Действуй заранее и явно. По возможности не проходи у него перед носом."], ["Когда уступают тебе • правило 17 МППСС", "Твоё судно сохраняет курс и скорость (stand-on vessel). Если судно слева явно не уступает, можешь действовать сам, по возможности не поворачивая влево. Если одного его манёвра для предотвращения столкновения уже мало, действовать обязан."], ["Встреча и обгон", "При встрече нос в нос с риском столкновения оба меняют курс вправо. При обгоне уступает обгоняющий до полного расхождения."]], "en": "I give way early and make my action clear. If possible, I avoid crossing ahead. I keep checking the other vessel until we are past and clear.", "sources": [["МППСС • правила 13–17", "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf#page=33"], ["Правила 5–8", "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf#page=19"]]}, {"n": 3, "title": "Судно в тумане", "group": "Как разойтись в море", "prompt": "В тумане ты видишь другое судно только на радаре. Можно считать, что оно обязано уступить?", "q": "In fog you detect a vessel by radar alone. Do you have the right to stand on?", "short": "Нет. Если в районе ограниченной видимости или рядом с ним суда не видят друг друга, действует правило 19. Оба оценивают риск и принимают меры.", "items": [["Кто должен действовать?", "Если суда в тумане не видят друг друга, оба действуют по правилу 19. Вызови капитана, усиль наблюдение, выбери безопасную скорость, подавай туманные сигналы. Машина готова к манёвру."], ["Что проверить по радару?", "По серии наблюдений оцени риск столкновения или тесного сближения. Действуй заранее. При смене курса по возможности избегай поворота влево для цели впереди траверза, кроме обгоняемой. Если цель на траверзе или позади него, избегай поворота в её сторону."], ["Слышен туманный сигнал впереди траверза", "Если риск не исключён, снизь ход до минимального для удержания курса. Так же действуй, если впереди траверза не избежать тесного сближения. При необходимости погаси ход. Соблюдай предельную осторожность до минования опасности."], ["Что означает «траверз»?", "Это направление прямо от борта, под 90° к продольной оси судна. Впереди траверза означает со стороны носа."]], "en": "No. Rule 19 applies. I call the master, maintain a safe speed, keep the engines ready and assess the target by radar. I act early if needed.", "sources": [["МППСС • правило 19", "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf#page=39"], ["Британское агентство MCA", "https://www.gov.uk/government/publications/mgn-369-mf-amendment-1-navigation-safety-navigation-practices-relevant-to-restricted-visibility/mgn-369-mf-amendment-1-navigation-safety-navigation-practices-relevant-to-restricted-visibility"]]}, {"n": 4, "title": "Что означают огни?", "group": "Огни и звуковые сигналы", "prompt": "Даёт ли танкеру особое право на расхождение сам факт перевозки газа?", "q": "Does carrying gas automatically give the ship a special status?", "short": "Нет. Смотри на реальные ограничения судна, его огни и дневные знаки. Сам груз преимущества не даёт.", "items": [["Два красных огня или два шара", "Огни здесь круговые, один над другим. Два красных — признак судна, лишённого возможности управляться (NUC). Проверь остальные огни. Если видны ещё и якорные, судно на мели. Днём у него три шара."], ["Красный, белый, красный", "Днём видны шар, ромб, шар. Судно ограничено в возможности маневрировать из-за своей работы (RAM). Перевозка газа сама по себе такого статуса не даёт."], ["Три красных огня или цилиндр", "Судно стеснено осадкой (CBD). Глубина и ширина акватории сильно мешают изменить курс. Эти дополнительные сигналы оно может выставлять."], ["Что слышно в тумане?", "Для этих трёх статусов — один продолжительный и два коротких. Обычное моторное судно с ходом относительно воды даёт один продолжительный, на ходу без движения относительно воды — два с паузой около 2 секунд. Серии не реже раза в 2 минуты."]], "en": "No. Carrying gas gives us no special priority. I check the other vessel’s lights, shapes and actual limitations.", "sources": [["Правила 27 и 28 • огни", "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf#page=83"], ["Правило 35 • звук", "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf#page=111"]]}, {"n": 5, "title": "Сколько под килем?", "group": "Запас воды под килем", "prompt": "Глубина по карте 12 м, уровень выше нуля карты на 0,8 м. Осадка 10,2 м, просадка 0,6 м, крен и волны добавляют 0,3 м. Какой запас остаётся?", "q": "How do you calculate under-keel clearance, or UKC?", "short": "Под килем останется 1,7 м. Сравни с обязательным минимумом на этом участке. В примере он 1,5 м, значит, сверх него остаётся только 20 см.", "items": [["Сколько воды на самом мелком месте?", "К глубине по карте 12,0 м прибавь уровень воды над нулём карты в момент прохода 0,8 м. Получится 12,8 м."], ["Как глубоко погрузится судно?", "Берём наибольшую осадку 10,2 м. На ходу судно проседает ещё на 0,6 м (squat). Крен и волны добавляют 0,3 м. Итого 11,1 м."], ["Хватит ли места?", "Запас под килем (UKC) = 12,8 − 11,1 = 1,7 м. Если вода опустится на 40 см, останется 1,3 м. При учебном минимуме 1,5 м проход по плану уже не подходит. Доложи капитану и пересчитай время прохода."], ["Откуда взять минимум?", "Сверь требования компании и порта. Учитывай точность промеров, дифферент, плотность воды и погрешность прогноза. Каждую поправку считай один раз."]], "en": "I subtract the dynamic draught from the available depth. That leaves 1.7 metres under the keel, just 20 centimetres above our example minimum.", "sources": [["План перехода • IMO", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.893%2821%29.pdf#page=5"], ["Пример расчётов • MAIB", "https://assets.publishing.service.gov.uk/media/61b73f52d3bf7f0558fdc39d/2021-15-KeyBora-Annexes.pdf#page=8"]]}, {"n": 6, "title": "Как настроить карту?", "group": "Электронная карта ECDIS", "prompt": "Ты задал на электронной карте безопасную изобату 11,8 м. Есть линии 10, 15 и 20 м. Какую выделит система?", "q": "What is the difference between safety depth and safety contour?", "short": "Система выберет 15 м. Safety Contour — граница на карте, а Safety Depth выделяет отдельные цифры глубин.", "items": [["Откуда взялись 11,8 м?", "В прошлом примере судну нужно 11,1 м плюс 1,5 м запаса. Если правила компании разрешают учесть гарантированный уровень воды +0,8 м, нужно 11,1 + 1,5 − 0,8 = 11,8 м по карте."], ["Какие цифры выделятся?", "Safety Depth — порог для отдельных отметок. Если их показ включён и задано 11,8 м, система выделит глубины 11,8 м и меньше."], ["Где пройдёт граница?", "Изобата соединяет точки равной глубины. Для Safety Contour система выбирает заданную изобату, а если её нет — следующую глубже. Здесь это 15 м. При движении тревога сработает, если пересечение ожидается в пределах заданного времени упреждения."], ["Что проверить на маршруте?", "Обновления карты, масштаб, качество промера (CATZOC), полосу пути и время упреждения. Разбери предупреждения. Не меняй порог только ради отключения тревоги."]], "en": "Safety depth highlights individual soundings. The safety contour marks a boundary. The next deeper contour here is fifteen metres.", "sources": [["Стандарт ECDIS • IMO", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.232%2882%29.pdf#page=6"], ["Настройки • MCA, § 5.9", "https://www.gov.uk/government/publications/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids"]]}, {"n": 7, "title": "Можно ли верить GPS?", "group": "Приборы на мостике", "prompt": "Электронная карта показывает, что ты на курсе, а берег на радаре ближе, чем должен быть. Что проверишь первым?", "q": "How do you check a doubtful GPS position?", "short": "Обеспечу безопасность, вызову капитана и определю место независимым способом. Два экрана от одного приёмника могут повторять одну ошибку.", "items": [["Как независимо проверить место?", "Доложи капитану и обеспечь безопасный ход. Измерь радаром расстояния до известных ориентиров или возьми визуальные пеленги. Сравни с местом по счислению. Две карты с одним приёмником не дают независимой проверки."], ["Как близко пройдёт другое судно?", "Радар с автосопровождением целей (ARPA) показывает расчётную дистанцию кратчайшего сближения (CPA) и время до него (TCPA). Сверь курс от гирокомпаса, скорость от лага и несколько последовательных наблюдений. После манёвра оцени заново."], ["Достаточно ли данных AIS?", "Эта система передаёт данные о судне. Они могут запаздывать или содержать ошибки, а некоторые суда вообще не передают сигнал. Сверяй по радару и глазами."], ["Что показывает эхолот?", "Проверь, откуда отсчитана глубина — от поверхности, датчика или киля. Если уже показано расстояние под килем, осадку второй раз не вычитай."]], "en": "I call the master and verify our position by radar ranges or visual bearings. Two displays using one GPS receiver can show the same error.", "sources": [["Приборы мостика • MCA", "https://www.gov.uk/government/publications/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids/mgn-379-mf-amendment-1-use-of-electronic-navigational-aids"], ["Пример эхолота • FURUNO", "https://www.furuno.com/en/products/echosounder/fe-800/index.html"]]}, {"n": 8, "title": "Как вызвать помощь?", "group": "Радиосвязь и спасение", "prompt": "Как судно вызывает помощь, получает предупреждения и помогает спасателям найти людей?", "q": "What GMDSS equipment do you use and why?", "short": "Для вызова использую радио или спутниковую станцию. Аварийный буй подаёт сигнал через спутники. Ответчик помогает спасателям найти нас вблизи.", "items": [["Как передать сигнал бедствия?", "ГМССБ (GMDSS) — глобальная морская система связи при бедствии и для обеспечения безопасности. Нужны два независимых способа оповещения берега через разные службы. На УКВ цифровой вызов (DSC) идёт по каналу 70, голос — по каналу 16."], ["Уточнить район плавания", "A1 — непрерывный цифровой вызов береговой станции на УКВ (VHF). A2 — за пределами A1 в зоне такой связи на средних частотах (MF). A3 — вне первых двух, в зоне признанной спутниковой службы с непрерывным оповещением, доступной судовой станции. Остальное — A4."], ["Получить предупреждения", "Береговая система NAVTEX и спутниковая рассылка EGC передают прогнозы, предупреждения и информацию о поиске и спасании. Оборудование выбирают под маршрут."], ["Найти людей", "Буй EPIRB передаёт бедствие на 406 МГц. Ответчик SART помогает найти плот по радару, AIS-SART передаёт его позицию по AIS. Переносные УКВ-станции нужны для связи на месте."]], "en": "The EPIRB sends a satellite distress alert. A radar SART or an AIS-SART helps rescuers locate us. The radio equipment depends on the sea area.", "sources": [["Районы связи • SOLAS IV", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.496%28105%29.pdf#page=5"], ["Оборудование • правило 7", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.496%28105%29.pdf#page=9"]]}, {"n": 9, "title": "Принял бедствие на УКВ", "group": "Сигнал бедствия", "prompt": "На канале 70 пришёл цифровой сигнал бедствия с другого судна. Нажмёшь подтверждение?", "q": "You receive a VHF DSC distress alert. What do you do first?", "short": "Сразу доложу капитану и начну слушать канал 16. Запишу данные и оценю, можем ли мы помочь. Автоматически подтверждать или ретранслировать цифровой сигнал нельзя.", "items": [["Сразу доложи капитану и слушай", "Запиши время UTC, номер судна (MMSI), место и характер бедствия. Оцени расстояние и возможность помочь. После цифрового сигнала на канале 70 слушай канал 16 пять минут. На средних частотах вызов идёт на 2187,5 кГц, голос — на 2182 кГц."], ["Берег ответил или уже идёт обмен", "Если можешь помочь, с разрешения капитана подтверди голосом судну в бедствии и сообщи береговой станции или спасательному центру (RCC). Если помочь не можешь, не мешай обмену."], ["Берег молчит и обмена нет", "Если вызов продолжается, с разрешения капитана подтверди голосом и извести берег или RCC. Если вызов прекратился, всё равно проинформируй берег или RCC. Запиши действия в журнал."], ["Что запрещено?", "При получении такого сигнала на УКВ или средних частотах не пересылай его цифровым вызовом DSC. Подтверждение по DSC допускается только в особом случае. Он разобран в теме «Голос или цифра?»."]], "en": "I inform the master immediately, listen on channel sixteen, note the distress details and assess our ability to assist. I follow the IMO response chart.", "sources": [["Схема IMO для УКВ и СЧ", "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Documents%20relevant%20to%20GMDSS/MSC.1-Circ.1657.pdf#page=5"], ["Разрешение капитана", "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Documents%20relevant%20to%20GMDSS/MSC.1-Circ.1657.pdf#page=4"]]}, {"n": 10, "title": "Голос или цифра?", "group": "Сигнал бедствия", "prompt": "Ты услышал голосом MAYDAY или принял цифровой сигнал на коротких волнах. Действия одинаковые?", "q": "How do you respond to a voice Mayday or an HF digital distress alert?", "short": "Сразу передам информацию капитану. При голосовом MAYDAY слушаю сообщение и не мешаю обмену. Для цифрового сигнала на коротких волнах есть отдельная схема.", "items": [["Голосом прозвучало MAYDAY", "Прекрати мешающие передачи. Запиши, кто, где, что случилось и какая нужна помощь. Следи за ответом берега и действуй по указаниям капитана. Пять минут из схемы цифрового вызова не означают, что при любом бедствии надо ждать."], ["Цифровой вызов на коротких волнах (HF)", "Слушай соответствующую голосовую частоту 5 минут. Если берег или RCC не подтвердили и не ретранслировали вызов и голосового обмена нет, с разрешения капитана вручную передай цифровое оповещение подходящей береговой станции и сообщи RCC."], ["Если уже идёт обмен или берег ответил", "Можешь помочь — свяжись с RCC наиболее эффективным способом. Веди журнал. Если судно может спасти людей, капитан обязан идти на помощь со всей скоростью. Если это невозможно или есть особые основания не следовать, запиши причины и извести спасателей."], ["Исключение для УКВ и средних частот", "Повторное оповещение с того же судна точно поблизости можно прекратить цифровым подтверждением лишь после консультации с берегом или RCC и с разрешения капитана."]], "en": "On HF I monitor the associated voice frequency. If there is no shore acknowledgement or relay and no distress traffic, I follow the HF relay procedure.", "sources": [["Схема IMO для HF", "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/Documents%20relevant%20to%20GMDSS/MSC.1-Circ.1657.pdf#page=6"], ["Обязанность помочь • SOLAS V/33", "https://www.gov.uk/government/publications/mgn-610-mf-amendment-1-solas-chapter-v-guidance-on-the-merchant-shipping-safety-of-navigation-regulations-2020/mgn-610-mf-amendment-1-navigation-solas-chapter-v-guidance-on-the-merchant-shipping-safety-of-navigation-regulations-2020"]]}, {"n": 11, "title": "Как сжижают газ?", "group": "Газовые грузы", "prompt": "Чем отличаются LNG и LPG? Можно ли сжижать оба газа при комнатной температуре одним давлением?", "q": "How are LNG and LPG liquefied? Can pressure alone liquefy both?", "short": "Нет. Метан при комнатной температуре одним повышением давления в жидкость не превратить. Пропан и бутан при такой температуре можно сжижать давлением.", "items": [["Зачем сжижать газ?", "Один и тот же груз в жидком виде занимает гораздо меньше места. Так за один рейс можно перевезти больше газа."], ["Как получают LNG?", "LNG — сжиженный природный газ, в основном метан. Из газа удаляют воду и углекислый газ. При давлении около атмосферного газ охлаждают примерно до −162 °C, и он становится жидким."], ["Что такое LPG?", "LPG — сжиженный нефтяной газ, обычно пропан, бутан или их смесь. Его перевозят под давлением, с охлаждением или сочетают оба способа. Выбор зависит от груза и конструкции танка, то есть грузовой ёмкости."], ["Достаточно ли одного давления?", "Нет. Метан при комнатной температуре одним повышением давления в жидкость не превратить. Пропан и бутан при такой температуре можно сжижать давлением."]], "en": "LNG is mainly methane cooled to about minus 162 degrees Celsius. LPG is usually propane or butane. We can liquefy LPG by pressure alone at room temperature.", "sources": [["GIIGNL • производство LNG", "https://www.giignl.org/about-lng"], ["Wärtsilä • перевозка LPG", "https://www.wartsila.com/encyclopedia/term/gas-carrier-types"]]}, {"n": 12, "title": "Почему растёт давление?", "group": "Газовые грузы", "prompt": "Почему в танке с LNG растёт давление? Как его контролируют в рейсе и при выгрузке?", "q": "What is boil-off gas and how do you control LNG tank pressure?", "short": "Тепло проходит даже через изоляцию. Часть LNG испаряется. Этот пар называют boil-off gas, или BOG. Если он накапливается, давление растёт.", "items": [["Перед погрузкой", "С берегом согласуют скорость подачи, связь и аварийную остановку. Проверяют защиту. Тёплые танки и трубы охлаждают постепенно по судовой инструкции, чтобы металл не треснул от резкого перепада температур."], ["Почему растёт давление?", "Тепло проходит даже через изоляцию. Часть LNG испаряется. Этот пар называют boil-off gas, или BOG. Если он накапливается, давление растёт."], ["В рейсе", "Следят за температурой и давлением. В зависимости от оборудования пар используют как топливо или охлаждают и снова превращают в жидкость. Штатно в атмосферу его не сбрасывают."], ["При выгрузке", "Насосы подают жидкость на берег. Чтобы давление в танке не упало слишком низко, освободившийся объём заполняют паром, например по линии возврата с берега."]], "en": "Heat enters the tank and some LNG evaporates. This vapour is boil-off gas. Depending on the ship, we control pressure by using this gas as fuel or reliquefying it.", "sources": [["IGC • глава 7", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.370%2893%29.pdf#page=108"], ["IGC • погрузка и выгрузка", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.370%2893%29.pdf#page=158"]]}, {"n": 13, "title": "Утечка при перекачке", "group": "Газовые грузы", "prompt": "При перекачке LPG ты заметил утечку на манифольде, где судовые трубы соединены с береговыми. Что делаешь?", "q": "You spot an LPG leak at the manifold during transfer. What do you do?", "short": "Поднимаю тревогу, ухожу из облака на наветренную сторону. Из безопасного места запускаю аварийную остановку по судовой инструкции. Сообщаю на грузовой пост и терминал.", "items": [["Утечка у соединения труб с берегом", "Поднимаю тревогу, ухожу из облака на наветренную сторону. Из безопасного места запускаю аварийную остановку по судовой инструкции. Сообщаю на грузовой пост и терминал."], ["Чем опасна утечка?", "Пары LPG могут загореться. Они тяжелее воздуха и скапливаются внизу, вытесняя воздух. Там можно задохнуться. Брызги жидкости вызывают обморожение."], ["Что делает ESD?", "Emergency shutdown — аварийная остановка. Система останавливает перекачку и закрывает аварийные клапаны в заданном порядке. В трубах ещё может остаться груз под давлением."], ["Что дальше?", "Предупреждаю людей, держусь подальше от утечки. В облако не захожу, соединение сам не подтягиваю. Действую по судовому аварийному плану."]], "en": "I raise the alarm, move upwind and activate the emergency shutdown from a safe place. I alert cargo control and the terminal and stay clear of the leak.", "sources": [["IGC • аварийная остановка", "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.370%2893%29.pdf#page=159"], ["NIOSH • опасности LPG", "https://www.cdc.gov/NIOSH/NPG/npgd0679.html"]]}];
+const byId=id=>document.getElementById(id);
+const main=byId('main'), buttons=byId('buttons');
+const modes=['read','practice','topics'];
+let mode='read',previous='read',reading=0,queue=[],step=0,shown=false,mistakes=[];
+const all=()=>cards.map((_,i)=>i);
+function el(parent,tag,cls,txt){
+  const node=document.createElement(tag);
+  if(cls)node.className=cls;
+  if(txt!==undefined)node.textContent=txt;
+  parent.appendChild(node);
+  return node;
+}
+function button(id,label,act,secondary=false,parent=buttons){
+  const b=el(parent,'button','btn'+(secondary?' secondary':''),label);
+  b.id=id;b.type='button';b.onclick=act;
+  return b;
+}
+function start(indices){
+  queue=indices.slice();step=0;shown=false;mistakes=[];
+  go('practice');
+}
+function go(target,first=false){
+  if(target==='topics'&&mode!=='topics')previous=mode;
+  mode=target;
+  modes.forEach(id=>byId(id).setAttribute('aria-pressed',String(id===mode)));
+  main.replaceChildren();buttons.replaceChildren();
+  if(mode==='topics')indexView();
+  else if(mode==='practice'&&step>=queue.length)results();
+  else cardView(mode==='practice');
+  byId('actions').hidden=!buttons.children.length;
+  if(!first){window.scrollTo(0,0);main.focus({preventScroll:true})}
+}
+function topic(parent,i,selected=false){
+  const b=el(parent,'button','topic');
+  b.dataset.n=cards[i].n;
+  el(b,'span','num',String(i+1));
+  el(b,'span','',cards[i].title);
+  if(selected)b.setAttribute('aria-current','true');
+  b.onclick=()=>{reading=i;go('read')};
+}
+function indexView(){
+  const list=el(main,'div');list.id='list';
+  el(list,'h2','','Темы собеседования');
+  if(previous==='practice'&&step<queue.length)button('resume','Продолжить тренировку',()=>go('practice'),true,list);
+  const groups=new Map();
+  cards.forEach((c,i)=>{
+    if(!groups.has(c.group)){
+      const section=el(list,'section','group');
+      el(section,'h3','eyebrow',c.group);
+      groups.set(c.group,section);
+    }
+    topic(groups.get(c.group),i,i===(previous==='practice'?queue[step]:reading));
+  });
+}
+function progress(c,position,length,testing){
+  const p=el(main,'div','progress');
+  el(p,'span','eyebrow',c.group);
+  const count=el(p,'span','counter');count.id='counter';
+  el(count,'b','',String(position+1));count.append(' из '+length);
+  const track=el(main,'div','track');
+  track.setAttribute('aria-hidden','true');
+  for(let j=0;j<length;j++)el(track,'i',j===position?'here':j<position?(testing&&mistakes.includes(queue[j])?'again':'past'):'');
+}
+function answer(parent,c){
+  const box=el(parent,'div','answer');box.id='answer';
+  const ru=el(box,'section');el(ru,'h3','eyebrow','Короткий ответ');
+  el(ru,'p','',c.short).id='short';
+  const en=el(box,'section','english');el(en,'h3','eyebrow','Как сказать по-английски');
+  const english=el(en,'p','',c.en);english.id='english';english.lang='en';
+  c.items.forEach(([heading,body],k)=>{
+    const detail=el(parent,'details','detail');detail.id='detail-'+k;
+    el(detail,'summary','',heading);el(detail,'p','long',body);
+  });
+  if(c.sources.length){
+    const d=el(parent,'details');d.id='sources';el(d,'summary','','Источники');
+    const ul=el(d,'ul','sources');
+    c.sources.forEach(([name,url])=>{
+      const li=el(ul,'li');
+      if(!/^https?:\/\//i.test(url)){li.textContent=name;return}
+      const a=el(li,'a','',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+    });
+  }
+}
+function grade(i,again){
+  if(again)mistakes.push(i);
+  step++;shown=false;go('practice');
+}
+function cardView(testing){
+  const i=testing?queue[step]:reading,c=cards[i];
+  progress(c,testing?step:i,testing?queue.length:cards.length,testing);
+  const article=el(main,'article');article.dataset.n=c.n;
+  const title=el(article,'h2','',c.prompt);title.id='question';
+  el(article,'p','question',c.q).lang='en';
+  if(testing&&!shown){
+    el(article,'p','practice-note','Ответь вслух по-английски. Затем открой ответ и сравни.');
+    button('reveal','Показать ответ',()=>{
+      shown=true;go('practice');
+      const box=byId('answer');box.tabIndex=-1;box.focus({preventScroll:true});
+      if(box.getBoundingClientRect().top>innerHeight*.48)box.scrollIntoView({block:'start'});
+    });
+    return;
+  }
+  answer(article,c);
+  el(article,'p','note','Учебные примеры для собеседования. На борту следуй процедурам судна и указаниям капитана.');
+  if(testing){
+    button('repeat','Повторить',()=>grade(i,true),true);
+    button('know','Знаю',()=>grade(i,false));
+  }else{
+    if(i>0)button('prev','Назад',()=>{reading--;go('read')},true);
+    if(i<cards.length-1)button('next','Дальше',()=>{reading++;go('read')});
+    else button('train','К тренировке',()=>byId('practice').click());
+  }
+}
+function results(){
+  const box=el(main,'section');box.id='result';
+  el(box,'h2','',mistakes.length?'Тренировка пройдена':'Все ответы знаешь');
+  const score=el(box,'div','score');
+  const yes=el(score,'div');el(yes,'b','',String(queue.length-mistakes.length));yes.append('Знаю');
+  const again=el(score,'div');el(again,'b','',String(mistakes.length));again.append('Повторить');
+  if(mistakes.length){
+    el(box,'h3','eyebrow','Что повторить');
+    mistakes.forEach(i=>topic(box,i));
+    button('restart','Все вопросы',()=>start(all()),true);
+    button('retry','Повторить ('+mistakes.length+')',()=>start(mistakes));
+  }else{
+    el(box,'p','helper',queue.length===cards.length?'Ты отметил все ответы как знакомые.':'Ты повторил все вопросы, которые вызывали трудности.');
+    button('restart','Пройти все вопросы ещё раз',()=>start(all()));
+  }
+}
+byId('read').onclick=()=>go('read');
+byId('practice').onclick=()=>queue.length?go('practice'):start(all());
+byId('topics').onclick=()=>go('topics');
+go('read',true);
+</script>
+</body>
+</html>
